@@ -30,8 +30,10 @@ gdjs.evtsExt__PanelSpriteSlider__PanelSpriteSlider.PanelSpriteSlider = class Pan
     this._objectData.OldParentWidth = Number("0") || 0;
     
 
-    // It calls the onCreated super implementation at the end.
-    this.onCreated();
+    if (!objectData.isFakeObjectForVariantEditor) {
+      // It calls the onCreated super implementation at the end.
+      this.onCreated();
+    }
   }
 
   // Hot-reload:

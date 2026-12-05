@@ -1,1 +1,2 @@
-Web build of "Paradoxical: Behind the Time"
+# paradoxical-html
+ Paradoxical builds for use in a web browser.

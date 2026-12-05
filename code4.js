@@ -1,86 +1,76 @@
-gdjs.MoveToMapCode = {};
-gdjs.MoveToMapCode.localVariables = [];
-gdjs.MoveToMapCode.idToCallbackMap = new Map();
-gdjs.MoveToMapCode.GDChapterLabelObjects1= [];
-gdjs.MoveToMapCode.GDChapterLabelObjects2= [];
-gdjs.MoveToMapCode.GDChapterLabelObjects3= [];
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1= [];
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects2= [];
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects3= [];
-gdjs.MoveToMapCode.GDChapterNameLabelObjects1= [];
-gdjs.MoveToMapCode.GDChapterNameLabelObjects2= [];
-gdjs.MoveToMapCode.GDChapterNameLabelObjects3= [];
-gdjs.MoveToMapCode.GDPlayerObjects1= [];
-gdjs.MoveToMapCode.GDPlayerObjects2= [];
-gdjs.MoveToMapCode.GDPlayerObjects3= [];
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects1= [];
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects2= [];
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects3= [];
-gdjs.MoveToMapCode.GDMapObjects1= [];
-gdjs.MoveToMapCode.GDMapObjects2= [];
-gdjs.MoveToMapCode.GDMapObjects3= [];
-gdjs.MoveToMapCode.GDParallaxObjects1= [];
-gdjs.MoveToMapCode.GDParallaxObjects2= [];
-gdjs.MoveToMapCode.GDParallaxObjects3= [];
-gdjs.MoveToMapCode.GDBackgroundMapObjects1= [];
-gdjs.MoveToMapCode.GDBackgroundMapObjects2= [];
-gdjs.MoveToMapCode.GDBackgroundMapObjects3= [];
-gdjs.MoveToMapCode.GDCursorObjects1= [];
-gdjs.MoveToMapCode.GDCursorObjects2= [];
-gdjs.MoveToMapCode.GDCursorObjects3= [];
-gdjs.MoveToMapCode.GDFlashEffectObjects1= [];
-gdjs.MoveToMapCode.GDFlashEffectObjects2= [];
-gdjs.MoveToMapCode.GDFlashEffectObjects3= [];
-gdjs.MoveToMapCode.GDHandAndGunObjects1= [];
-gdjs.MoveToMapCode.GDHandAndGunObjects2= [];
-gdjs.MoveToMapCode.GDHandAndGunObjects3= [];
-gdjs.MoveToMapCode.GDAmmoHUDObjects1= [];
-gdjs.MoveToMapCode.GDAmmoHUDObjects2= [];
-gdjs.MoveToMapCode.GDAmmoHUDObjects3= [];
-gdjs.MoveToMapCode.GDReloadMessageObjects1= [];
-gdjs.MoveToMapCode.GDReloadMessageObjects2= [];
-gdjs.MoveToMapCode.GDReloadMessageObjects3= [];
+gdjs.YouDiedCode = {};
+gdjs.YouDiedCode.localVariables = [];
+gdjs.YouDiedCode.idToCallbackMap = new Map();
+gdjs.YouDiedCode.GDYouDiedLabelObjects1= [];
+gdjs.YouDiedCode.GDYouDiedLabelObjects2= [];
+gdjs.YouDiedCode.GDYouDiedTextObjects1= [];
+gdjs.YouDiedCode.GDYouDiedTextObjects2= [];
+gdjs.YouDiedCode.GDReturnTextObjects1= [];
+gdjs.YouDiedCode.GDReturnTextObjects2= [];
+gdjs.YouDiedCode.GDRestartLevelButtonObjects1= [];
+gdjs.YouDiedCode.GDRestartLevelButtonObjects2= [];
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects1= [];
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects2= [];
+gdjs.YouDiedCode.GDPlayerObjects1= [];
+gdjs.YouDiedCode.GDPlayerObjects2= [];
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects1= [];
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects2= [];
+gdjs.YouDiedCode.GDMapObjects1= [];
+gdjs.YouDiedCode.GDMapObjects2= [];
+gdjs.YouDiedCode.GDParallaxObjects1= [];
+gdjs.YouDiedCode.GDParallaxObjects2= [];
+gdjs.YouDiedCode.GDBackgroundMapObjects1= [];
+gdjs.YouDiedCode.GDBackgroundMapObjects2= [];
+gdjs.YouDiedCode.GDCursorObjects1= [];
+gdjs.YouDiedCode.GDCursorObjects2= [];
+gdjs.YouDiedCode.GDFlashEffectObjects1= [];
+gdjs.YouDiedCode.GDFlashEffectObjects2= [];
+gdjs.YouDiedCode.GDHandAndGunObjects1= [];
+gdjs.YouDiedCode.GDHandAndGunObjects2= [];
+gdjs.YouDiedCode.GDAmmoHUDObjects1= [];
+gdjs.YouDiedCode.GDAmmoHUDObjects2= [];
+gdjs.YouDiedCode.GDReloadMessageObjects1= [];
+gdjs.YouDiedCode.GDReloadMessageObjects2= [];
+gdjs.YouDiedCode.GDPistolBulletObjects1= [];
+gdjs.YouDiedCode.GDPistolBulletObjects2= [];
+gdjs.YouDiedCode.GDZombieObjects1= [];
+gdjs.YouDiedCode.GDZombieObjects2= [];
+gdjs.YouDiedCode.GDPauseTextObjects1= [];
+gdjs.YouDiedCode.GDPauseTextObjects2= [];
+gdjs.YouDiedCode.GDGlitchEventObjects1= [];
+gdjs.YouDiedCode.GDGlitchEventObjects2= [];
+gdjs.YouDiedCode.GDHPBarObjects1= [];
+gdjs.YouDiedCode.GDHPBarObjects2= [];
+gdjs.YouDiedCode.GDMedicineChestObjects1= [];
+gdjs.YouDiedCode.GDMedicineChestObjects2= [];
+gdjs.YouDiedCode.GDAmmoChestObjects1= [];
+gdjs.YouDiedCode.GDAmmoChestObjects2= [];
+gdjs.YouDiedCode.GDMobileMoveControlObjects1= [];
+gdjs.YouDiedCode.GDMobileMoveControlObjects2= [];
+gdjs.YouDiedCode.GDMobileShootControlObjects1= [];
+gdjs.YouDiedCode.GDMobileShootControlObjects2= [];
+gdjs.YouDiedCode.GDDialogTriggerObjects1= [];
+gdjs.YouDiedCode.GDDialogTriggerObjects2= [];
+gdjs.YouDiedCode.GDDialogTextObjects1= [];
+gdjs.YouDiedCode.GDDialogTextObjects2= [];
+gdjs.YouDiedCode.GDStairsMapObjects1= [];
+gdjs.YouDiedCode.GDStairsMapObjects2= [];
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects1= [];
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects2= [];
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects1= [];
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects2= [];
+gdjs.YouDiedCode.GDLightSourceObjects1= [];
+gdjs.YouDiedCode.GDLightSourceObjects2= [];
 
 
-gdjs.MoveToMapCode.asyncCallback21068868 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.MoveToMapCode.localVariables);
-{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(2).getAsString(), false);
+gdjs.YouDiedCode.asyncCallback23462140 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.YouDiedCode.localVariables);
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(0).getAsString(), false);
 }
-gdjs.MoveToMapCode.localVariables.length = 0;
+gdjs.YouDiedCode.localVariables.length = 0;
 }
-gdjs.MoveToMapCode.idToCallbackMap.set(21068868, gdjs.MoveToMapCode.asyncCallback21068868);
-gdjs.MoveToMapCode.eventsList0 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.MoveToMapCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.MoveToMapCode.asyncCallback21068868(runtimeScene, asyncObjectsList)), 21068868, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.MoveToMapCode.asyncCallback21068524 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.MoveToMapCode.localVariables);
-gdjs.copyArray(asyncObjectsList.getObjects("FlashEffect"), gdjs.MoveToMapCode.GDFlashEffectObjects2);
-
-{for(var i = 0, len = gdjs.MoveToMapCode.GDFlashEffectObjects2.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDFlashEffectObjects2[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Forward", 255, null);
-}
-}
-
-{ //Subevents
-gdjs.MoveToMapCode.eventsList0(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.MoveToMapCode.localVariables.length = 0;
-}
-gdjs.MoveToMapCode.idToCallbackMap.set(21068524, gdjs.MoveToMapCode.asyncCallback21068524);
-gdjs.MoveToMapCode.eventsList1 = function(runtimeScene) {
+gdjs.YouDiedCode.idToCallbackMap.set(23462140, gdjs.YouDiedCode.asyncCallback23462140);
+gdjs.YouDiedCode.eventsList0 = function(runtimeScene) {
 
 {
 
@@ -88,35 +78,100 @@ gdjs.MoveToMapCode.eventsList1 = function(runtimeScene) {
 {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.MoveToMapCode.localVariables);
-for (const obj of gdjs.MoveToMapCode.GDFlashEffectObjects1) asyncObjectsList.addObject("FlashEffect", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.MoveToMapCode.asyncCallback21068524(runtimeScene, asyncObjectsList)), 21068524, asyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.YouDiedCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.YouDiedCode.asyncCallback23462140(runtimeScene, asyncObjectsList)), 23462140, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.MoveToMapCode.eventsList2 = function(runtimeScene) {
+};gdjs.YouDiedCode.asyncCallback23470564 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.YouDiedCode.localVariables);
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "WelcomeScreen", false);
+}
+gdjs.YouDiedCode.localVariables.length = 0;
+}
+gdjs.YouDiedCode.idToCallbackMap.set(23470564, gdjs.YouDiedCode.asyncCallback23470564);
+gdjs.YouDiedCode.eventsList1 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.YouDiedCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.YouDiedCode.asyncCallback23470564(runtimeScene, asyncObjectsList)), 23470564, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.YouDiedCode.eventsList2 = function(runtimeScene) {
 
 {
 
 
 let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("FlashEffect"), gdjs.YouDiedCode.GDFlashEffectObjects1);
+gdjs.copyArray(runtimeScene.getObjects("ReturnText"), gdjs.YouDiedCode.GDReturnTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedLabel"), gdjs.YouDiedCode.GDYouDiedLabelObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedText"), gdjs.YouDiedCode.GDYouDiedTextObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDFlashEffectObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDFlashEffectObjects1[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Backward", 255, null);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedLabelObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedLabelObjects1[i].getBehavior("Opacity").setOpacity(0);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedTextObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedTextObjects1[i].getBehavior("Opacity").setOpacity(0);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDReturnTextObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDReturnTextObjects1[i].getBehavior("Opacity").setOpacity(0);
+}
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).setBoolean(true);
+}
+}
+
+}
+
+
 {
-gdjs.copyArray(runtimeScene.getObjects("ChapterLabel"), gdjs.MoveToMapCode.GDChapterLabelObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ChapterNameLabel"), gdjs.MoveToMapCode.GDChapterNameLabelObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ChapterSubtitleLabel"), gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1);
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterLabelObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getScene().getVariables().getFromIndex(0).getAsBoolean();
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("RestartLevelButton"), gdjs.YouDiedCode.GDRestartLevelButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("ReturnToMenuButton"), gdjs.YouDiedCode.GDReturnToMenuButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedLabel"), gdjs.YouDiedCode.GDYouDiedLabelObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedText"), gdjs.YouDiedCode.GDYouDiedTextObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedLabelObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedLabelObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.lerp((gdjs.YouDiedCode.GDYouDiedLabelObjects1[i].getOpacity()), 255, gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene) * 1));
 }
 }
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedTextObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedTextObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.lerp((gdjs.YouDiedCode.GDYouDiedTextObjects1[i].getOpacity()), 255, gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene) * 2));
 }
 }
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterNameLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterNameLabelObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+{for(var i = 0, len = gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDRestartLevelButtonObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.lerp((( gdjs.YouDiedCode.GDYouDiedTextObjects1.length === 0 ) ? 0 :gdjs.YouDiedCode.GDYouDiedTextObjects1[0].getOpacity()), 255, gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene) * 3));
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDReturnToMenuButtonObjects1[i].getBehavior("Opacity").setOpacity(gdjs.evtTools.common.lerp((( gdjs.YouDiedCode.GDYouDiedTextObjects1.length === 0 ) ? 0 :gdjs.YouDiedCode.GDYouDiedTextObjects1[0].getOpacity()), 255, gdjs.evtTools.runtimeScene.getElapsedTimeInSeconds(runtimeScene) * 3));
 }
 }
 }
@@ -129,33 +184,116 @@ gdjs.copyArray(runtimeScene.getObjects("ChapterSubtitleLabel"), gdjs.MoveToMapCo
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("ChapterLabel"), gdjs.MoveToMapCode.GDChapterLabelObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ChapterNameLabel"), gdjs.MoveToMapCode.GDChapterNameLabelObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ChapterSubtitleLabel"), gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1);
-gdjs.copyArray(runtimeScene.getObjects("FlashEffect"), gdjs.MoveToMapCode.GDFlashEffectObjects1);
-{for(var i = 0, len = gdjs.MoveToMapCode.GDFlashEffectObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDFlashEffectObjects1[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Backward", 255, null);
+gdjs.copyArray(runtimeScene.getObjects("FlashEffect"), gdjs.YouDiedCode.GDFlashEffectObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDFlashEffectObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDFlashEffectObjects1[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Forward", 255, null);
 }
 }
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterLabelObjects1[i].getBehavior("Text").setText("Chapter " + runtimeScene.getGame().getVariables().getFromIndex(3).getAsString());
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "WelcomeScreen", false);
 }
 }
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterNameLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterNameLabelObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(4).getAsString());
+
 }
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("RestartLevelButton"), gdjs.YouDiedCode.GDRestartLevelButtonObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length;i<l;++i) {
+    if ( gdjs.YouDiedCode.GDRestartLevelButtonObjects1[i].IsClicked(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.YouDiedCode.GDRestartLevelButtonObjects1[k] = gdjs.YouDiedCode.GDRestartLevelButtonObjects1[i];
+        ++k;
+    }
 }
-{for(var i = 0, len = gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1.length ;i < len;++i) {
-    gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(5).getAsString());
+gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("FlashEffect"), gdjs.YouDiedCode.GDFlashEffectObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDFlashEffectObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDFlashEffectObjects1[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Forward", 255, null);
 }
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "NewChapterSound", false, 100, 1);
 }
 
 { //Subevents
-gdjs.MoveToMapCode.eventsList1(runtimeScene);} //End of subevents
+gdjs.YouDiedCode.eventsList0(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("ReturnToMenuButton"), gdjs.YouDiedCode.GDReturnToMenuButtonObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length;i<l;++i) {
+    if ( gdjs.YouDiedCode.GDReturnToMenuButtonObjects1[i].IsClicked(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.YouDiedCode.GDReturnToMenuButtonObjects1[k] = gdjs.YouDiedCode.GDReturnToMenuButtonObjects1[i];
+        ++k;
+    }
+}
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length = k;
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("FlashEffect"), gdjs.YouDiedCode.GDFlashEffectObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDFlashEffectObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDFlashEffectObjects1[i].getBehavior("FlashTransitionPainter").PaintEffect("0;0;0", 1, "Flash", "Forward", 255, null);
+}
+}
+
+{ //Subevents
+gdjs.YouDiedCode.eventsList1(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("RestartLevelButton"), gdjs.YouDiedCode.GDRestartLevelButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("ReturnText"), gdjs.YouDiedCode.GDReturnTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("ReturnToMenuButton"), gdjs.YouDiedCode.GDReturnToMenuButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedLabel"), gdjs.YouDiedCode.GDYouDiedLabelObjects1);
+gdjs.copyArray(runtimeScene.getObjects("YouDiedText"), gdjs.YouDiedCode.GDYouDiedTextObjects1);
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedTextObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedTextObjects1[i].setPosition((gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) - (gdjs.YouDiedCode.GDYouDiedTextObjects1[i].getWidth())) / 2,(gdjs.evtTools.window.getGameResolutionHeight(runtimeScene) - (gdjs.YouDiedCode.GDYouDiedTextObjects1[i].getHeight())) / 2);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDYouDiedLabelObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDYouDiedLabelObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDReturnTextObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDReturnTextObjects1[i].setX((gdjs.evtTools.window.getWindowInnerWidth() - (gdjs.YouDiedCode.GDReturnTextObjects1[i].getWidth())) / 2);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDRestartLevelButtonObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+}
+}
+{for(var i = 0, len = gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length ;i < len;++i) {
+    gdjs.YouDiedCode.GDReturnToMenuButtonObjects1[i].setCenterXInScene(gdjs.evtTools.window.getGameResolutionWidth(runtimeScene) / 2);
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
 }
 
 }
@@ -163,93 +301,135 @@ gdjs.MoveToMapCode.eventsList1(runtimeScene);} //End of subevents
 
 };
 
-gdjs.MoveToMapCode.func = function(runtimeScene) {
+gdjs.YouDiedCode.func = function(runtimeScene) {
 runtimeScene.getOnceTriggers().startNewFrame();
 
-gdjs.MoveToMapCode.GDChapterLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects1.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects2.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects3.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects1.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects2.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects3.length = 0;
-gdjs.MoveToMapCode.GDMapObjects1.length = 0;
-gdjs.MoveToMapCode.GDMapObjects2.length = 0;
-gdjs.MoveToMapCode.GDMapObjects3.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects1.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects2.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects3.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects1.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects2.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects3.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects1.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects2.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects3.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects1.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects2.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects3.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects1.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects2.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects3.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects1.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects2.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects3.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects1.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects2.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects3.length = 0;
+gdjs.YouDiedCode.GDYouDiedLabelObjects1.length = 0;
+gdjs.YouDiedCode.GDYouDiedLabelObjects2.length = 0;
+gdjs.YouDiedCode.GDYouDiedTextObjects1.length = 0;
+gdjs.YouDiedCode.GDYouDiedTextObjects2.length = 0;
+gdjs.YouDiedCode.GDReturnTextObjects1.length = 0;
+gdjs.YouDiedCode.GDReturnTextObjects2.length = 0;
+gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDRestartLevelButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDPlayerObjects1.length = 0;
+gdjs.YouDiedCode.GDPlayerObjects2.length = 0;
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects1.length = 0;
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects2.length = 0;
+gdjs.YouDiedCode.GDMapObjects1.length = 0;
+gdjs.YouDiedCode.GDMapObjects2.length = 0;
+gdjs.YouDiedCode.GDParallaxObjects1.length = 0;
+gdjs.YouDiedCode.GDParallaxObjects2.length = 0;
+gdjs.YouDiedCode.GDBackgroundMapObjects1.length = 0;
+gdjs.YouDiedCode.GDBackgroundMapObjects2.length = 0;
+gdjs.YouDiedCode.GDCursorObjects1.length = 0;
+gdjs.YouDiedCode.GDCursorObjects2.length = 0;
+gdjs.YouDiedCode.GDFlashEffectObjects1.length = 0;
+gdjs.YouDiedCode.GDFlashEffectObjects2.length = 0;
+gdjs.YouDiedCode.GDHandAndGunObjects1.length = 0;
+gdjs.YouDiedCode.GDHandAndGunObjects2.length = 0;
+gdjs.YouDiedCode.GDAmmoHUDObjects1.length = 0;
+gdjs.YouDiedCode.GDAmmoHUDObjects2.length = 0;
+gdjs.YouDiedCode.GDReloadMessageObjects1.length = 0;
+gdjs.YouDiedCode.GDReloadMessageObjects2.length = 0;
+gdjs.YouDiedCode.GDPistolBulletObjects1.length = 0;
+gdjs.YouDiedCode.GDPistolBulletObjects2.length = 0;
+gdjs.YouDiedCode.GDZombieObjects1.length = 0;
+gdjs.YouDiedCode.GDZombieObjects2.length = 0;
+gdjs.YouDiedCode.GDPauseTextObjects1.length = 0;
+gdjs.YouDiedCode.GDPauseTextObjects2.length = 0;
+gdjs.YouDiedCode.GDGlitchEventObjects1.length = 0;
+gdjs.YouDiedCode.GDGlitchEventObjects2.length = 0;
+gdjs.YouDiedCode.GDHPBarObjects1.length = 0;
+gdjs.YouDiedCode.GDHPBarObjects2.length = 0;
+gdjs.YouDiedCode.GDMedicineChestObjects1.length = 0;
+gdjs.YouDiedCode.GDMedicineChestObjects2.length = 0;
+gdjs.YouDiedCode.GDAmmoChestObjects1.length = 0;
+gdjs.YouDiedCode.GDAmmoChestObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileMoveControlObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileMoveControlObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileShootControlObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileShootControlObjects2.length = 0;
+gdjs.YouDiedCode.GDDialogTriggerObjects1.length = 0;
+gdjs.YouDiedCode.GDDialogTriggerObjects2.length = 0;
+gdjs.YouDiedCode.GDDialogTextObjects1.length = 0;
+gdjs.YouDiedCode.GDDialogTextObjects2.length = 0;
+gdjs.YouDiedCode.GDStairsMapObjects1.length = 0;
+gdjs.YouDiedCode.GDStairsMapObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDLightSourceObjects1.length = 0;
+gdjs.YouDiedCode.GDLightSourceObjects2.length = 0;
 
-gdjs.MoveToMapCode.eventsList2(runtimeScene);
-gdjs.MoveToMapCode.GDChapterLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterSubtitleLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects1.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects2.length = 0;
-gdjs.MoveToMapCode.GDChapterNameLabelObjects3.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects1.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects2.length = 0;
-gdjs.MoveToMapCode.GDPlayerObjects3.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects1.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects2.length = 0;
-gdjs.MoveToMapCode.GDPlayerFalledMarkerObjects3.length = 0;
-gdjs.MoveToMapCode.GDMapObjects1.length = 0;
-gdjs.MoveToMapCode.GDMapObjects2.length = 0;
-gdjs.MoveToMapCode.GDMapObjects3.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects1.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects2.length = 0;
-gdjs.MoveToMapCode.GDParallaxObjects3.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects1.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects2.length = 0;
-gdjs.MoveToMapCode.GDBackgroundMapObjects3.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects1.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects2.length = 0;
-gdjs.MoveToMapCode.GDCursorObjects3.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects1.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects2.length = 0;
-gdjs.MoveToMapCode.GDFlashEffectObjects3.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects1.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects2.length = 0;
-gdjs.MoveToMapCode.GDHandAndGunObjects3.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects1.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects2.length = 0;
-gdjs.MoveToMapCode.GDAmmoHUDObjects3.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects1.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects2.length = 0;
-gdjs.MoveToMapCode.GDReloadMessageObjects3.length = 0;
+gdjs.YouDiedCode.eventsList2(runtimeScene);
+gdjs.YouDiedCode.GDYouDiedLabelObjects1.length = 0;
+gdjs.YouDiedCode.GDYouDiedLabelObjects2.length = 0;
+gdjs.YouDiedCode.GDYouDiedTextObjects1.length = 0;
+gdjs.YouDiedCode.GDYouDiedTextObjects2.length = 0;
+gdjs.YouDiedCode.GDReturnTextObjects1.length = 0;
+gdjs.YouDiedCode.GDReturnTextObjects2.length = 0;
+gdjs.YouDiedCode.GDRestartLevelButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDRestartLevelButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDReturnToMenuButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDPlayerObjects1.length = 0;
+gdjs.YouDiedCode.GDPlayerObjects2.length = 0;
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects1.length = 0;
+gdjs.YouDiedCode.GDPlayerFalledMarkerObjects2.length = 0;
+gdjs.YouDiedCode.GDMapObjects1.length = 0;
+gdjs.YouDiedCode.GDMapObjects2.length = 0;
+gdjs.YouDiedCode.GDParallaxObjects1.length = 0;
+gdjs.YouDiedCode.GDParallaxObjects2.length = 0;
+gdjs.YouDiedCode.GDBackgroundMapObjects1.length = 0;
+gdjs.YouDiedCode.GDBackgroundMapObjects2.length = 0;
+gdjs.YouDiedCode.GDCursorObjects1.length = 0;
+gdjs.YouDiedCode.GDCursorObjects2.length = 0;
+gdjs.YouDiedCode.GDFlashEffectObjects1.length = 0;
+gdjs.YouDiedCode.GDFlashEffectObjects2.length = 0;
+gdjs.YouDiedCode.GDHandAndGunObjects1.length = 0;
+gdjs.YouDiedCode.GDHandAndGunObjects2.length = 0;
+gdjs.YouDiedCode.GDAmmoHUDObjects1.length = 0;
+gdjs.YouDiedCode.GDAmmoHUDObjects2.length = 0;
+gdjs.YouDiedCode.GDReloadMessageObjects1.length = 0;
+gdjs.YouDiedCode.GDReloadMessageObjects2.length = 0;
+gdjs.YouDiedCode.GDPistolBulletObjects1.length = 0;
+gdjs.YouDiedCode.GDPistolBulletObjects2.length = 0;
+gdjs.YouDiedCode.GDZombieObjects1.length = 0;
+gdjs.YouDiedCode.GDZombieObjects2.length = 0;
+gdjs.YouDiedCode.GDPauseTextObjects1.length = 0;
+gdjs.YouDiedCode.GDPauseTextObjects2.length = 0;
+gdjs.YouDiedCode.GDGlitchEventObjects1.length = 0;
+gdjs.YouDiedCode.GDGlitchEventObjects2.length = 0;
+gdjs.YouDiedCode.GDHPBarObjects1.length = 0;
+gdjs.YouDiedCode.GDHPBarObjects2.length = 0;
+gdjs.YouDiedCode.GDMedicineChestObjects1.length = 0;
+gdjs.YouDiedCode.GDMedicineChestObjects2.length = 0;
+gdjs.YouDiedCode.GDAmmoChestObjects1.length = 0;
+gdjs.YouDiedCode.GDAmmoChestObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileMoveControlObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileMoveControlObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileShootControlObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileShootControlObjects2.length = 0;
+gdjs.YouDiedCode.GDDialogTriggerObjects1.length = 0;
+gdjs.YouDiedCode.GDDialogTriggerObjects2.length = 0;
+gdjs.YouDiedCode.GDDialogTextObjects1.length = 0;
+gdjs.YouDiedCode.GDDialogTextObjects2.length = 0;
+gdjs.YouDiedCode.GDStairsMapObjects1.length = 0;
+gdjs.YouDiedCode.GDStairsMapObjects2.length = 0;
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDMobileExitToMenuButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects1.length = 0;
+gdjs.YouDiedCode.GDMobilePlayerJumpButtonObjects2.length = 0;
+gdjs.YouDiedCode.GDLightSourceObjects1.length = 0;
+gdjs.YouDiedCode.GDLightSourceObjects2.length = 0;
 
 
 return;
 
 }
 
-gdjs['MoveToMapCode'] = gdjs.MoveToMapCode;
+gdjs['YouDiedCode'] = gdjs.YouDiedCode;
